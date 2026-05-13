@@ -1,0 +1,171 @@
+/* ── layout ──────────────────────────────────────────────── */
+body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  font-family: ui-monospace, "Cascadia Code", "Fira Code", monospace;
+}
+
+.gol-root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-family: inherit;
+  -webkit-user-select: none;
+  user-select: none;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  min-height: 100vh;
+  color: #e5e5e5;
+  justify-content: center;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ── stats bar ───────────────────────────────────────────── */
+.gol-stats {
+  display: flex;
+  gap: 2rem;
+  font-size: 14px;
+  color: #b0b0b0;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gol-stats strong {
+  font-weight: 600;
+  color: #00ff88;
+}
+
+/* ── main control buttons ────────────────────────────────── */
+.gol-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.gol-btn {
+  padding: 8px 16px;
+  font-family: inherit;
+  font-size: 13px;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #d4d4d4;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.gol-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #606060;
+  transform: translateY(-1px);
+}
+
+.gol-btn--active {
+  background: #00ff88;
+  border-color: #00ff88;
+  color: #0a0a0a;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+/* ── speed slider ────────────────────────────────────────── */
+.gol-speed-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+  color: #b0b0b0;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gol-slider {
+  width: 120px;
+  accent-color: #00ff88;
+}
+
+.gol-speed-val {
+  width: 40px;
+  font-size: 13px;
+  color: #00ff88;
+  font-weight: 600;
+}
+
+/* ── pattern buttons ─────────────────────────────────────── */
+.gol-patterns-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.gol-section-label {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #808080;
+  font-weight: 500;
+}
+
+.gol-patterns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.gol-pattern-btn {
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 12px;
+  border: 1px solid #404040;
+  border-radius: 6px;
+  background: rgba(0, 255, 136, 0.1);
+  color: #00ff88;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gol-pattern-btn:hover {
+  background: rgba(0, 255, 136, 0.2);
+  border-color: #00ff88;
+}
+
+/* ── canvas ──────────────────────────────────────────────── */
+.gol-canvas-wrap {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  border: 2px solid rgba(0, 255, 136, 0.3);
+}
+
+.gol-canvas {
+  display: block;
+  background: #0a0a0a;
+}
+
+/* ── hint ────────────────────────────────────────────────── */
+.gol-hint {
+  font-size: 12px;
+  color: #808080;
+  text-align: center;
+  margin-top: -6px;
+}
